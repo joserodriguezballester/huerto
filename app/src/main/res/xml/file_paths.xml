@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <cache-path name="my_images" path="images/"/>
+    <!-- Puedes usar <external-cache-path...> o <files-path...> si prefieres guardar en otro lado -->
+    <!-- cache-path es bueno para imágenes temporales que la cámara genera -->
+</paths>
